@@ -12,7 +12,7 @@
 ### column
 * 그리드 생성 
 #### field
-- json으로 받아온 값들의 key 값 
+__ json으로 받아온 값들의 key 값 
 #### caption
 - 그리드 컬럼의 타이틀 
 #### name
